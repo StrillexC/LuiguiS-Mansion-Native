@@ -48,8 +48,6 @@ The APK contains **no ROM**. Install it, tap Play, and pick your own decrypted d
 - The bottom-screen stripes fix (never omit bottom draws + invalidate old shader cache) is in code; final confirmation is the phone test.
 - Not claiming "first in the world" — just: playable, 60 fps, low-end phone, and these findings, shared so Pocket Native can polish the details upstream.
 
-**Please give me credit / Por favor, dejadme créditos** — Strillex https://github.com/StrillexC
-
 ---
 
 # Español
@@ -95,5 +93,3 @@ El APK **no contiene ROM**. Instálalo, toca Jugar y elige tu propio volcado des
 - Jugable a unos 60 fps en el Moto G7 Power, probado por mí en el teléfono real, imagen de la Adreno 506).
 - El arreglo de las rayas de la pantalla inferior (nunca omitir dibujos inferiores + invalidar la caché vieja de shaders) está en código; la confirmación final es la prueba en el teléfono.
 - No afirmo "primeros del mundo" — solo: jugable, 60 fps, teléfono gama baja, y estos descubrimientos, compartidos para que Pocket Native pula los detalles en el proyecto oficial.
-
-**Please give me credit / Por favor, dejadme créditos** — Strillex https://github.com/StrillexC
